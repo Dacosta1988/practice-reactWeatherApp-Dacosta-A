@@ -1,0 +1,42 @@
+main {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+.city-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+button {
+  padding: 10px 16px;
+  border: 1px solid #888;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dcefe4;
+  color: #163b29;
+}
+
+.weather-details {
+  margin-top: 60vh;
+  padding: 24px 0;
+  border-top: 1px solid #888;
+  scroll-margin-top: 24px;
+}
+
+main {
+  padding-bottom: 60vh;
+}
